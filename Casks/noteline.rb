@@ -1,9 +1,9 @@
 cask "noteline" do
   arch arm: "", intel: "-Intel"
 
-  version "0.2.44"
-  sha256 arm: "58e3544ab63e15dccce6235dd17a91a4317972484023fae01215e707e583acd2",
-         intel: "d9d96522be86290ca6c6703660b8f7b8cadddafd40f9358d66226cc01492b511"
+  version "0.2.45"
+  sha256 arm: "9ce4a8e21d1b70e7f76f30bee18466745c15192d31ec8f2588712b22588c5e83",
+         intel: "0ca46ece22898b7abfff6ebe5c13350a3b5b4ac847339f4bd4fea37b0884609d"
 
   url "https://github.com/flowlab-works/noteline-releases/releases/download/v#{version}/Noteline#{arch}.dmg"
   name "Noteline"
